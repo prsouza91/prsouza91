@@ -8,7 +8,7 @@
 
 ---
 
-# ☁️ Cloud Engineer | AWS | Infrastructure & Cloud Operations
+# ☁️ Infrastructure & Cloud 
 
 Profissional de TI com 9 anos de experiência em Infraestrutura e Suporte, atualmente atuando com Cloud Computing e educação em tecnologia.
 
